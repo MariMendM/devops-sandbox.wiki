@@ -78,9 +78,10 @@ Example of pipeline's groovy script stage using SSH credentials:
   }
 ```
 
-### Configuring automatic webhook GitHub-Jenkins
+### Configuring automatic webhook GitHub-Jenkins (for pipeline)
 
 Considerations before start:
+* Next steps assume a pipeline is already created
 * Jenkins' job must be run at least once manually before the hook will work
 
 At Jenkins, configure Jenkins' part of webhook:
