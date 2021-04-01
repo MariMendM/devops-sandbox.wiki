@@ -148,7 +148,7 @@ At Jenkins, Configure Docker:
 ## <a name="JenkinsExtEmailNot"></a> Configuring Extended email notification (with gmail smtp)
 
 Considerations before to start:
-* SMTP Port shall be opened for outbound of Jenkins server
+* SMTP Port shall be opened for outbound in Jenkins server
 
 At Jenkins:
 * Install plugin "Email Extension Plugin"
