@@ -67,13 +67,13 @@ At Jenkins, create GitHub credentials:
         * Description = SSH private key to GitHub for groovy script (any description desired)
         * Username = GitHub account user name
         * Private key = CTRL-V \<private\> key generated
-        * Passphrase = leave blank
+        * Passphrase = leave blank (or fulfill it with passphrase from key file, as input in ssh-keygen)
 
 Example of pipeline's groovy script stage using SSH credentials:
 ```
   stage('Cloning github repository')
   {  steps
-     {   git url: 'git@github.com:MariMendM/projectXXX.git', credentialsId: 'GithubSSHCredential'
+     {   git url: 'git@github.com:MariMendM/examplerepo.git', credentialsId: 'GithubSSHCredential'
      }
   }
 ```
@@ -81,7 +81,7 @@ Example of pipeline's groovy script stage using SSH credentials:
 ### Configuring automatic webhook GitHub-Jenkins
 
 Considerations before start:
-* Jenkins' job has to have run at least once manually before the hook will work
+* Jenkins' job must be run at least once manually before the hook will work
 
 At Jenkins, configure Jenkins' part of webhook:
 * Navigate to pipeline job, menu _Configure_
