@@ -114,7 +114,9 @@ At Jenkins's host:
    sudo usermod -a -G docker jenkins
 ```
 * Restart Jenkins
-
+```
+   sudo service jenkins restart
+```
 At DockerHub, create account access token:
 * Under profile, navigate menus _Account Settings -> Security_
   * Click "New access token"
@@ -128,7 +130,7 @@ At Jenkins, create DockerHub credentials:
       * Add credentials
       * Kind = Username with password
       * Scope = Global
-      * Username = mariane3m
+      * Username = DockerHub user name
       * Password = CTRL-V token generated at DockerHub
       * ID = DockerhubUsrTokenCredential (any name desired; it is the name used inside jenkinsfile)
       * Description = User and access token from DockerHub (any description desired)
