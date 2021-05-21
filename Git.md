@@ -9,8 +9,8 @@ Steps to perform a sparse checkout from a single subfolder of a given repository
 
 1. Create a directory:
    ```
-   mkdir /home/ubuntu/devops-project001
-   cd /home/ubuntu/devops-project001
+   mkdir /home/ubuntu/devops-sandbox
+   cd /home/ubuntu/devops-sandbox
    ```
 1. Start a Git repository:
    ```
@@ -26,6 +26,7 @@ Steps to perform a sparse checkout from a single subfolder of a given repository
    ```
 1. Create a file "sparse-checkout" in the path ".git/info" (the hidden folder ".git" was created by 'git init'):
    ```
+   touch .git/info/sparse-checkout
    ```
 1. Edit created file to input the name of the sub folder to be cloned:
    ```
